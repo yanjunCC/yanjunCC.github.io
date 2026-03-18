@@ -1,0 +1,17 @@
+current directory: /Users/yanjuncui/Documents/yanjunCC.github.io/vendor/bundle/ruby/3.1.0/gems/eventmachine-1.2.7/ext/fastfilereader
+/Users/yanjuncui/.rbenv/versions/3.1.4/bin/ruby -I /Users/yanjuncui/.rbenv/versions/3.1.4/lib/ruby/3.1.0 extconf.rb
+creating Makefile
+
+current directory: /Users/yanjuncui/Documents/yanjunCC.github.io/vendor/bundle/ruby/3.1.0/gems/eventmachine-1.2.7/ext/fastfilereader
+make DESTDIR\= sitearchdir\=./.gem.20251025-92956-lrueqj sitelibdir\=./.gem.20251025-92956-lrueqj clean
+
+current directory: /Users/yanjuncui/Documents/yanjunCC.github.io/vendor/bundle/ruby/3.1.0/gems/eventmachine-1.2.7/ext/fastfilereader
+make DESTDIR\= sitearchdir\=./.gem.20251025-92956-lrueqj sitelibdir\=./.gem.20251025-92956-lrueqj
+compiling mapper.cpp
+compiling rubymain.cpp
+linking shared-object fastfilereaderext.bundle
+ld: warning: ignoring duplicate libraries: '-lruby.3.1'
+
+current directory: /Users/yanjuncui/Documents/yanjunCC.github.io/vendor/bundle/ruby/3.1.0/gems/eventmachine-1.2.7/ext/fastfilereader
+make DESTDIR\= sitearchdir\=./.gem.20251025-92956-lrueqj sitelibdir\=./.gem.20251025-92956-lrueqj install
+/usr/bin/install -c -m 0755 fastfilereaderext.bundle ./.gem.20251025-92956-lrueqj

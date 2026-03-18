@@ -107,3 +107,231 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+body {
+    background: #f4f3ef;
+}
+
+.photography-page {
+    max-width: 920px;
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Crect x='4' y='9' width='24' height='16' rx='3' fill='%23111111'/%3E%3Crect x='8' y='6' width='6' height='4' rx='1.5' fill='%23111111'/%3E%3Ccircle cx='16' cy='17' r='5.5' fill='%23ffffff'/%3E%3Ccircle cx='16' cy='17' r='3' fill='%23111111'/%3E%3Ccircle cx='24' cy='13' r='1.5' fill='%23ffffff'/%3E%3C/svg%3E") 8 8, auto;
+}
+
+body.photography-theme {
+    background: #171a1d;
+    color: #ece7df;
+}
+
+body.photography-theme .masthead {
+    background: rgba(23, 26, 29, 0.94);
+    border-bottom-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+}
+
+body.photography-theme .masthead a,
+body.photography-theme .greedy-nav a,
+body.photography-theme .greedy-nav .visible-links a {
+    color: #f3efe8;
+}
+
+body.photography-theme .greedy-nav {
+    background: transparent;
+}
+
+body.photography-theme .greedy-nav button {
+    color: #f3efe8;
+}
+
+body.photography-theme .navicon,
+body.photography-theme .navicon:before,
+body.photography-theme .navicon:after {
+    background: #f3efe8;
+}
+
+body.photography-theme #main {
+    color: #ece7df;
+}
+
+body.photography-theme .page__content,
+body.photography-theme .page__content p,
+body.photography-theme .page__content li,
+body.photography-theme .page__content h1,
+body.photography-theme .page__content h2,
+body.photography-theme .page__content h3,
+body.photography-theme .page__content strong {
+    color: inherit;
+}
+
+body.photography-theme .page__content a {
+    color: #f4ede2;
+}
+
+body.photography-theme .author__name,
+body.photography-theme .author__bio,
+body.photography-theme .author__urls,
+body.photography-theme .author__urls li,
+body.photography-theme .author__urls a,
+body.photography-theme .author__urls_sm a,
+body.photography-theme .author__content {
+    color: #ded7cd;
+}
+
+body.photography-theme .author__avatar img,
+body.photography-theme .author__avatar {
+    border-color: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+body.photography-theme .photography-page {
+    color: #efe8de;
+}
+
+.photography-intro {
+    max-width: 44rem;
+    margin: 0 0 1.5rem;
+    color: #aaa49b;
+    font-size: 1rem;
+}
+
+.photography-index {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem 1.2rem;
+    margin: 0 0 2.25rem;
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid #ececec;
+}
+
+.photography-index a {
+    color: #a7a099;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.photography-index a:hover {
+    color: #f5eee2;
+    text-decoration: none;
+}
+
+.photography-page a,
+.photography-page img,
+.photography-page .photo-card {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Crect x='4' y='9' width='24' height='16' rx='3' fill='%23111111'/%3E%3Crect x='8' y='6' width='6' height='4' rx='1.5' fill='%23111111'/%3E%3Ccircle cx='16' cy='17' r='5.5' fill='%23ffffff'/%3E%3Ccircle cx='16' cy='17' r='3' fill='%23111111'/%3E%3Ccircle cx='24' cy='13' r='1.5' fill='%23ffffff'/%3E%3C/svg%3E") 8 8, pointer;
+}
+
+.photo-section {
+    margin: 0 0 4rem;
+}
+
+.photo-section__header {
+    margin-bottom: 1rem;
+}
+
+.photo-section__title {
+    margin: 0;
+    border: 0;
+    line-height: 1.15;
+    font-size: 1.4rem;
+    color: #d6d0c8;
+}
+
+.photo-card {
+    display: block;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 2px;
+    background: #202428;
+    box-shadow: none;
+    text-decoration: none;
+    transition: opacity 180ms ease;
+}
+
+.photo-card:hover {
+    opacity: 0.92;
+}
+
+body.photography-theme .mfp-bg {
+    background: rgba(13, 15, 17, 0.96);
+}
+
+body.photography-theme .mfp-container,
+body.photography-theme .mfp-content,
+body.photography-theme .mfp-figure,
+body.photography-theme .mfp-bottom-bar,
+body.photography-theme .mfp-title,
+body.photography-theme .mfp-counter,
+body.photography-theme .mfp-close,
+body.photography-theme .mfp-arrow {
+    color: #f1ebe1;
+}
+
+body.photography-theme .mfp-figure:after {
+    background: #171a1d;
+    box-shadow: none;
+}
+
+body.photography-theme .mfp-img {
+    background: #171a1d;
+}
+
+.photo-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.photo-flow {
+    display: grid;
+    gap: 1rem;
+}
+
+.photo-row {
+    display: grid;
+    gap: 1rem;
+    align-items: start;
+}
+
+.photo-row--single {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.photo-row--pair-landscape {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.photo-row--pair-portrait {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.photo-row--mix {
+    grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+}
+
+.photo-row--people-composed {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.photo-stack-vertical {
+    display: grid;
+    gap: 1rem;
+    align-content: start;
+}
+
+@include breakpoint(max-width $large) {
+    .photography-page {
+        max-width: 860px;
+    }
+}
+
+@include breakpoint(max-width $medium) {
+    .photography-page {
+        max-width: 100%;
+    }
+
+    .photo-row--pair-landscape,
+    .photo-row--pair-portrait,
+    .photo-row--mix,
+    .photo-row--people-composed {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

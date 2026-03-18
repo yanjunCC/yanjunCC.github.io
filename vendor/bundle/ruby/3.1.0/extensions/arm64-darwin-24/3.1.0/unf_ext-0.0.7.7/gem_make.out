@@ -1,0 +1,17 @@
+current directory: /Users/yanjuncui/Documents/yanjunCC.github.io/vendor/bundle/ruby/3.1.0/gems/unf_ext-0.0.7.7/ext/unf_ext
+/Users/yanjuncui/.rbenv/versions/3.1.4/bin/ruby -I /Users/yanjuncui/.rbenv/versions/3.1.4/lib/ruby/3.1.0 extconf.rb
+checking for -lstdc++... yes
+creating Makefile
+
+current directory: /Users/yanjuncui/Documents/yanjunCC.github.io/vendor/bundle/ruby/3.1.0/gems/unf_ext-0.0.7.7/ext/unf_ext
+make DESTDIR\= sitearchdir\=./.gem.20251025-92956-9jm51u sitelibdir\=./.gem.20251025-92956-9jm51u clean
+
+current directory: /Users/yanjuncui/Documents/yanjunCC.github.io/vendor/bundle/ruby/3.1.0/gems/unf_ext-0.0.7.7/ext/unf_ext
+make DESTDIR\= sitearchdir\=./.gem.20251025-92956-9jm51u sitelibdir\=./.gem.20251025-92956-9jm51u
+compiling unf.cc
+linking shared-object unf_ext.bundle
+ld: warning: ignoring duplicate libraries: '-lc++', '-lruby.3.1'
+
+current directory: /Users/yanjuncui/Documents/yanjunCC.github.io/vendor/bundle/ruby/3.1.0/gems/unf_ext-0.0.7.7/ext/unf_ext
+make DESTDIR\= sitearchdir\=./.gem.20251025-92956-9jm51u sitelibdir\=./.gem.20251025-92956-9jm51u install
+/usr/bin/install -c -m 0755 unf_ext.bundle ./.gem.20251025-92956-9jm51u
