@@ -9,7 +9,6 @@
 title                    : "Yanjun Cui"
 description              : "CS PhD Candidate at Dartmouth College"
 repository               : "yanjunCC/yanjunCC.github.io"
-google_scholar_stats_use_cdn : true
 
 # google analytics
 # google_analytics_id      : G-SWFCX99KQZ
@@ -88,7 +87,6 @@ exclude:
   - package.json
   - tmp
   - vendor
-  - google_scholar_crawler
   - images/photography
 keep_files:
   - .git
