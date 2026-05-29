@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Yanjun Cui"
-description              : "TODO"
+description              : "CS PhD Candidate at Dartmouth College"
 repository               : "yanjunCC/yanjunCC.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -24,7 +24,7 @@ author:
   name             : "Yanjun Cui"
   avatar           : "images/yc_profile.jpg"
   bio              : ""
-  location         : "United States"
+  location         : "Hanover, NH"
   employer         : "Dartmouth College"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=tauTBOgAAAAJ&hl=en"
@@ -89,6 +89,7 @@ exclude:
   - tmp
   - vendor
   - google_scholar_crawler
+  - images/photography
 keep_files:
   - .git
   - .svn

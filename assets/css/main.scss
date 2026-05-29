@@ -250,6 +250,18 @@ body.photography-theme .photography-page {
     opacity: 0.92;
 }
 
+.photo-card.reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 700ms ease, transform 700ms ease;
+    will-change: opacity, transform;
+}
+
+.photo-card.reveal.is-visible {
+    opacity: 1;
+    transform: none;
+}
+
 body.photography-theme .mfp-bg {
     background: rgba(13, 15, 17, 0.96);
 }
@@ -280,41 +292,29 @@ body.photography-theme .mfp-img {
     height: auto;
 }
 
-.photo-flow {
-    display: grid;
+/* Balanced columns: photos are pre-distributed into three columns server-side
+   (greedy shortest-column placement) so heights stay even and each photo keeps
+   its native aspect ratio. */
+.photo-masonry {
+    display: flex;
     gap: 1rem;
+    align-items: flex-start;
 }
 
-.photo-row {
-    display: grid;
-    gap: 1rem;
-    align-items: start;
+.photo-col {
+    flex: 1 1 0;
+    min-width: 0;
 }
 
-.photo-row--single {
-    grid-template-columns: minmax(0, 1fr);
+.photo-col .photo-card {
+    margin: 0 0 1rem;
 }
 
-.photo-row--pair-landscape {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.photo-row--pair-portrait {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.photo-row--mix {
-    grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
-}
-
-.photo-row--people-composed {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-}
-
-.photo-stack-vertical {
-    display: grid;
-    gap: 1rem;
-    align-content: start;
+/* Full-width feature row: a wide panorama spans the whole gallery width above
+   the columns, so its detail stays legible instead of shrinking into one column. */
+.photo-banner {
+    display: block;
+    margin: 0 0 1rem;
 }
 
 @include breakpoint(max-width $large) {
@@ -327,11 +327,107 @@ body.photography-theme .mfp-img {
     .photography-page {
         max-width: 100%;
     }
+}
 
-    .photo-row--pair-landscape,
-    .photo-row--pair-portrait,
-    .photo-row--mix,
-    .photo-row--people-composed {
-        grid-template-columns: minmax(0, 1fr);
+/* Collapse to a single flowing column on narrow screens. display: contents
+   dissolves the column wrappers so every photo stacks in source order. */
+@include breakpoint(max-width 600px) {
+    .photo-masonry {
+        display: block;
     }
+
+    .photo-col {
+        display: contents;
+    }
+}
+
+/* =========================================================
+   Academic homepage - subtle "arts" accents (Dartmouth green)
+   ========================================================= */
+body.academic-theme {
+    background: #f6f4ef;
+}
+
+.academic-theme .page__content {
+    line-height: 1.78;
+    color: #2a2a28;
+}
+
+.academic-theme .page__content h1 {
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+    letter-spacing: 0.2px;
+    color: #1c1c1c;
+    margin: 2.6rem 0 1.1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid #e3ded4;
+}
+
+.academic-theme .page__content h1:first-child {
+    margin-top: 0.4rem;
+}
+
+.academic-theme .page__content a {
+    color: #00693e; /* Dartmouth green */
+    text-decoration: none;
+    border-bottom: 1px solid rgba(0, 105, 62, 0.25);
+    transition: border-color 150ms ease;
+}
+
+.academic-theme .page__content a:hover {
+    border-bottom-color: #00693e;
+}
+
+/* News - green tabular dates */
+.academic-theme .news-list li {
+    margin-bottom: 0.4rem;
+}
+
+.academic-theme .news-list em {
+    color: #00693e;
+    font-style: normal;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Publications - text-only list */
+.academic-theme .pub-list {
+    margin: 0;
+    padding-left: 1.3rem;
+}
+
+.academic-theme .pub-list li {
+    margin-bottom: 1.15rem;
+    line-height: 1.5;
+}
+
+.academic-theme .pub-title {
+    display: block;
+    font-weight: 600;
+    color: #1c1c1c;
+}
+
+.academic-theme .pub-authors {
+    display: block;
+    color: #4a4a46;
+    font-size: 0.95rem;
+}
+
+.academic-theme .pub-venue {
+    display: block;
+    color: #00693e;
+    font-style: italic;
+    font-size: 0.92rem;
+}
+
+.academic-theme .pub-links {
+    display: block;
+    font-size: 0.9rem;
+}
+
+.academic-theme .pub-note {
+    color: #6f6a60;
+    font-size: 0.95rem;
+    margin-top: 1.2rem;
 }

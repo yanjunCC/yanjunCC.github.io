@@ -1,4 +1,9 @@
 _site/
 push.sh
 .DS_Store
+.claude/
 /github_myprofile_updater/README.md
+
+# Full-resolution photography originals (kept locally only; optimized
+# web/thumb versions live in images/gallery/ and are committed).
+/images/photography/
