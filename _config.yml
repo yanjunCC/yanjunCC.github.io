@@ -7,7 +7,8 @@
 
 # Site Settings
 title                    : "Yanjun Cui"
-description              : "CS PhD Candidate at Dartmouth College"
+description              : "Yanjun Cui is a Computer Science PhD candidate at Dartmouth College working on agentic AI, AI agents for healthcare, and human-AI interaction."
+url                      : "https://yanjuncc.github.io"
 repository               : "yanjunCC/yanjunCC.github.io"
 
 # google analytics
@@ -88,6 +89,7 @@ exclude:
   - tmp
   - vendor
   - images/photography
+  - _pages/includes
 keep_files:
   - .git
   - .svn
