@@ -89,6 +89,7 @@ exclude:
   - tmp
   - vendor
   - images/photography
+  - scripts
   - _pages/includes
 keep_files:
   - .git

@@ -1,0 +1,192 @@
+# Photography page data. Each section renders as a masonry grid in source order.
+# file: name inside images/gallery/<section id>/{thumb,web}/ ; w/h: thumb pixel size
+# banner: true makes a group's first photo span the full grid width (wide panoramas).
+# Add photos with: python3 scripts/add_photos.py (see the script header).
+sections:
+  - id: shorelines
+    title: Shorelines
+    photos:
+      - { file: shorelines-01.jpg, w: 720, h: 169, alt: "Pier stretching across a calm blue bay", banner: true }
+      - { file: shorelines-02.jpg, w: 720, h: 405, alt: "Small tree-covered island reflected in calm lake" }
+      - { file: shorelines-03.jpg, w: 720, h: 480, alt: "Pale sea cliffs and coves along the California coast" }
+      - { file: shorelines-04.jpg, w: 480, h: 720, alt: "Golden Gate Bridge glimpsed between dark cypress trunks" }
+      - { file: shorelines-05.jpg, w: 720, h: 480, alt: "Silhouetted beachgoers at a golden Gulf sunset" }
+      - { file: shorelines-06.jpg, w: 720, h: 480, alt: "Gulls flying low over blue lake water" }
+      - { file: shorelines-07.jpg, w: 480, h: 720, alt: "Emerald Bay and Fannette Island from above, Lake Tahoe" }
+      - { file: shorelines-08.jpg, w: 480, h: 720, alt: "Mount Rainier floating above a lake dock at evening" }
+      - { file: shorelines-09.jpg, w: 720, h: 405, alt: "Lone fishing boat on misty, still lake" }
+      - { file: shorelines-10.jpg, w: 480, h: 720, alt: "Clouds reflected in calm pond under blue sky" }
+      - { file: shorelines-11.jpg, w: 720, h: 480, alt: "Clear rippled water over sand at Lake Tahoe shore" }
+      - { file: shorelines-12.jpg, w: 480, h: 720, alt: "Swimmers on a float in sun glitter beneath a leaning tree" }
+      - { file: shorelines-13.jpg, w: 720, h: 407, alt: "Two dolphins leaping through blue ocean spray" }
+      - { file: shorelines-14.jpg, w: 720, h: 480, alt: "Whales surfacing, mist catching a faint rainbow" }
+      - { file: shorelines-15.jpg, w: 720, h: 480, alt: "Whale tail rising beside a distant whale-watch boat" }
+      - { file: shorelines-16.jpg, w: 480, h: 720, alt: "Seagull gliding above the open sea with a passing boat" }
+      - { file: shorelines-17.jpg, w: 480, h: 720, alt: "Lobster boat at sea with a gull skimming the water" }
+      - { file: shorelines-18.jpg, w: 480, h: 720, alt: "Lone tree on a green clifftop under clear sky" }
+      - { file: shorelines-19.jpg, w: 720, h: 480, alt: "Fishing boat crossing a calm blue sea" }
+      - { file: shorelines-20.jpg, w: 720, h: 480, alt: "Harbor breakwater under summer clouds" }
+      - { file: shorelines-21.jpg, w: 720, h: 480, alt: "Humpback whale breaching off the coast" }
+      - { file: shorelines-22.jpg, w: 720, h: 242, alt: "Thin panorama of a coastline under bright clouds" }
+      - { file: shorelines-23.jpg, w: 720, h: 480, alt: "Aerial view of Shonan coastline curving beneath summer clouds" }
+      - { file: shorelines-24.jpg, w: 480, h: 720, alt: "Gull on a rock as waves roll in" }
+      - { file: shorelines-25.jpg, w: 480, h: 720, alt: "The Lone Cypress on its granite outcrop above the sea" }
+      - { file: shorelines-26.jpg, w: 480, h: 720, alt: "Gull landing on stone jetty below a white lighthouse" }
+      - { file: shorelines-27.jpg, w: 720, h: 480, alt: "Gull in flight over a jetty leading to a lighthouse" }
+      - { file: shorelines-28.jpg, w: 720, h: 480, alt: "Two dogs racing across white sand at Carmel Beach" }
+      - { file: shorelines-29.jpg, w: 720, h: 480, alt: "Windswept cypress leaning over a rocky Pacific shore" }
+      - { file: shorelines-30.jpg, w: 720, h: 290, alt: "Quiet rocky shoreline at golden hour" }
+      - { file: shorelines-31.jpg, w: 480, h: 720, alt: "Gull perched on a wire above a gabled roof" }
+      - { file: shorelines-32.jpg, w: 480, h: 720, alt: "Small figure standing on a rock above the surf" }
+      - { file: shorelines-33.jpg, w: 480, h: 720, alt: "Weathered shacks on pilings in a fishing cove" }
+      - { file: shorelines-34.jpg, w: 720, h: 481, alt: "Dusk light glazing wet sand as the tide pulls back" }
+  - id: open
+    title: Open Ground
+    photos:
+      - { file: open-01.jpg, w: 720, h: 480, alt: "Turquoise inlet below forested coastal mountains" }
+      - { file: open-02.jpg, w: 480, h: 720, alt: "Railroad tracks blurring through a green tunnel of trees" }
+      - { file: open-03.jpg, w: 480, h: 720, alt: "White hydrangea against a wall of summer green" }
+      - { file: open-04.jpg, w: 480, h: 720, alt: "Hot-air balloons drifting over a desert town at dawn" }
+      - { file: open-05.jpg, w: 480, h: 720, alt: "Giant sequoias with sunlit crowns against blue sky" }
+      - { file: open-06.jpg, w: 720, h: 480, alt: "Mossy boulders and trickling water in a shaded ravine" }
+      - { file: open-07.jpg, w: 720, h: 480, alt: "Suspension bridge half hidden in dense evergreens" }
+      - { file: open-08.jpg, w: 480, h: 720, alt: "Backlit green leaves against a bright sky" }
+      - { file: open-09.jpg, w: 480, h: 720, alt: "Climbing vine leaves spiraling up a tree trunk" }
+      - { file: open-10.jpg, w: 480, h: 720, alt: "Suspension bridge with walkers plunging into a green forest" }
+      - { file: open-11.jpg, w: 480, h: 720, alt: "Mown path through meadow under summer clouds" }
+      - { file: open-12.jpg, w: 480, h: 720, alt: "Wooden steps leading into a lush green forest path" }
+      - { file: open-13.jpg, w: 720, h: 480, alt: "Cloud shadows drifting over layered green mountain ranges" }
+      - { file: open-14.jpg, w: 720, h: 480, alt: "Snowy peak framed by tree branches and old rooftops" }
+      - { file: open-15.jpg, w: 720, h: 480, alt: "Rocky ridge path under puffy clouds in the Presidentials" }
+      - { file: open-16.jpg, w: 720, h: 480, alt: "Blue cog railway train on a rocky summit" }
+      - { file: open-17.jpg, w: 720, h: 480, alt: "Cog railway tracks running toward clouds through spruce forest" }
+      - { file: open-18.jpg, w: 405, h: 720, alt: "Summit lodge beneath jagged peak in Squamish mountains" }
+      - { file: open-19.jpg, w: 720, h: 480, alt: "Curving tracks across White Sands dunes under soft clouds" }
+      - { file: open-20.jpg, w: 720, h: 480, alt: "Lone tuff hoodoo rising above a juniper-covered canyon" }
+      - { file: open-21.jpg, w: 480, h: 720, alt: "Leaf shadows falling on a pink adobe wall" }
+      - { file: open-22.jpg, w: 480, h: 720, alt: "Cholla cactus against a weathered adobe wall" }
+      - { file: open-23.jpg, w: 480, h: 720, alt: "Southwestern market of steer skulls and metal flowers" }
+      - { file: open-24.jpg, w: 720, h: 480, alt: "Lone balloon descending over high-desert scrub" }
+      - { file: open-25.jpg, w: 480, h: 720, alt: "Hot air balloon floating over sunlit desert terrain" }
+      - { file: open-26.jpg, w: 480, h: 720, alt: "Hot air balloon burners against a rainbow-striped envelope" }
+  - id: seasons
+    title: Seasons
+    photos:
+      - { file: seasons-01.jpg, w: 480, h: 720, alt: "White crabapple blossoms reaching into a blue summer sky" }
+      - { file: seasons-02.jpg, w: 720, h: 480, alt: "Autumn road winding between turning trees" }
+      - { file: seasons-03.jpg, w: 720, h: 480, alt: "Winding lake through hills of peak autumn color" }
+      - { file: seasons-04.jpg, w: 480, h: 720, alt: "Walkers on a lakeshore above a mirror of fall color" }
+      - { file: seasons-05.jpg, w: 720, h: 480, alt: "Spinning blur of green leaves and pink blossom" }
+      - { file: seasons-06.jpg, w: 720, h: 480, alt: "Spring blossoms against a city brick facade" }
+      - { file: seasons-07.jpg, w: 720, h: 480, alt: "Spinning blur of purple wildflowers in grass" }
+      - { file: seasons-08.jpg, w: 514, h: 720, alt: "White blossoms spilling over a brick doorway" }
+      - { file: seasons-09.jpg, w: 480, h: 720, alt: "A single sunflower beside a weathered shingled window" }
+      - { file: seasons-10.jpg, w: 480, h: 720, alt: "Passer-by in red under a pink crabapple tree" }
+      - { file: seasons-11.jpg, w: 480, h: 720, alt: "Cluster of white daisies against dark foliage" }
+      - { file: seasons-12.jpg, w: 480, h: 720, alt: "Pink flower in glass vases before mountain and lake" }
+      - { file: seasons-13.jpg, w: 480, h: 720, alt: "Squirrel nibbling on a rock among bare branches" }
+      - { file: seasons-14.jpg, w: 480, h: 720, alt: "Mountain lodge amid early autumn slopes" }
+      - { file: seasons-15.jpg, w: 720, h: 480, alt: "Notch lake below cloud-draped mountains in fall" }
+      - { file: seasons-16.jpg, w: 480, h: 720, alt: "Rocky summit ridge under a clear sky" }
+      - { file: seasons-17.jpg, w: 480, h: 720, alt: "Lake ringed by fall color with distant ridges" }
+      - { file: seasons-18.jpg, w: 480, h: 720, alt: "Town street in fall, a school bus rounding the bend" }
+      - { file: seasons-19.jpg, w: 480, h: 720, alt: "Curving road through a shaded autumn forest" }
+      - { file: seasons-20.jpg, w: 720, h: 480, alt: "White country church beside a road in autumn color" }
+      - { file: seasons-21.jpg, w: 720, h: 480, alt: "Autumn valley and village seen from a mountain summit" }
+      - { file: seasons-22.jpg, w: 720, h: 405, alt: "Winding lake among autumn hills seen from an overlook" }
+      - { file: seasons-23.jpg, w: 720, h: 480, alt: "Autumn hillside above a wind-rippled mountain lake" }
+      - { file: seasons-24.jpg, w: 720, h: 405, alt: "Autumn treeline mirrored in a still blue lake" }
+      - { file: seasons-25.jpg, w: 480, h: 720, alt: "Power lines crossing an autumn hillside toward blue mountains" }
+      - { file: seasons-26.jpg, w: 720, h: 405, alt: "Rolling hills in red and orange autumn color" }
+      - { file: seasons-27.jpg, w: 720, h: 405, alt: "Marshy pond beneath a mountain in fall color" }
+      - { file: seasons-28.jpg, w: 720, h: 480, alt: "Road winding through birches toward an autumn mountain" }
+      - { file: seasons-29.jpg, w: 480, h: 720, alt: "Red and gold trees mirrored in a still lake" }
+      - { file: seasons-30.jpg, w: 720, h: 480, alt: "Chateau Frontenac above a snowy old town" }
+      - { file: seasons-31.jpg, w: 720, h: 405, alt: "Wide frozen river and snowy shore with a lone gull" }
+      - { file: seasons-32.jpg, w: 720, h: 480, alt: "Ferry crossing an icy river past a coast guard ship" }
+      - { file: seasons-33.jpg, w: 720, h: 480, alt: "Frozen river winding toward a sunlit city skyline" }
+      - { file: seasons-34.jpg, w: 480, h: 720, alt: "Icy river and small lighthouse framed by bare branches" }
+  - id: passersby
+    title: Passersby
+    photos:
+      - { file: passersby-01.jpg, w: 720, h: 480, alt: "Pedestrians crossing a snowy street in a blizzard, black and white" }
+      - { file: passersby-02.jpg, w: 480, h: 720, alt: "Cable car climbing California Street toward the Bay Bridge" }
+      - { file: passersby-03.jpg, w: 720, h: 480, alt: "A man resting with his guitar at a flower market" }
+      - { file: passersby-04.jpg, w: 720, h: 481, alt: "Cook tending the grill in a warmly lit kitchen" }
+      - { file: passersby-05.jpg, w: 556, h: 720, alt: "Two students crossing campus through falling snow" }
+      - { file: passersby-06.jpg, w: 480, h: 720, alt: "Fisherman in plaid shirt selling catch from his boat" }
+      - { file: passersby-07.jpg, w: 480, h: 720, alt: "Smiley-face balloons above lakeside onlookers" }
+      - { file: passersby-08.jpg, w: 480, h: 720, alt: "Grey shingled shop with an American flag and porch sitters" }
+      - { file: passersby-09.jpg, w: 540, h: 720, alt: "Delivery van driver framed in his window on a city street" }
+      - { file: passersby-10.jpg, w: 480, h: 720, alt: "Black-and-white city bus with its driver at the window" }
+      - { file: passersby-11.jpg, w: 556, h: 720, alt: "A lone figure climbing snow-covered library steps" }
+      - { file: passersby-12.jpg, w: 480, h: 720, alt: "Walker and dog by a lattice garden arbor" }
+      - { file: passersby-13.jpg, w: 720, h: 480, alt: "A man sketching a sculpture in a museum gallery" }
+      - { file: passersby-14.jpg, w: 720, h: 480, alt: "Vendor at a seaside lobster roll shack counter" }
+      - { file: passersby-15.jpg, w: 720, h: 480, alt: "Shinto bride in white walking with groom across shrine courtyard" }
+      - { file: passersby-16.jpg, w: 480, h: 720, alt: "Elderly vendor selling sunflowers at a farmers market" }
+      - { file: passersby-17.jpg, w: 556, h: 720, alt: "Portrait of a man on a winter street corner" }
+      - { file: passersby-18.jpg, w: 480, h: 720, alt: "Vintage streetcar approaching down the tracks" }
+      - { file: passersby-19.jpg, w: 480, h: 720, alt: "Two people on a shop porch under a striped awning" }
+      - { file: passersby-20.jpg, w: 720, h: 480, alt: "Crowds streaming across Shibuya Crossing at night" }
+      - { file: passersby-21.jpg, w: 480, h: 720, alt: "Customer at a red kids' snack cart in the forest" }
+      - { file: passersby-22.jpg, w: 480, h: 720, alt: "Costumed vendor reflected in round mirror hung with red tassels" }
+      - { file: passersby-23.jpg, w: 480, h: 720, alt: "Silhouetted figures before a glowing pink neon stall" }
+      - { file: passersby-24.jpg, w: 480, h: 720, alt: "Vendor preparing candied haws on a night street" }
+      - { file: passersby-25.jpg, w: 480, h: 720, alt: "Person reaching toward glowing flower lanterns in the dark" }
+      - { file: passersby-26.jpg, w: 480, h: 720, alt: "Couple inside a pink neon-lit rickshaw at night" }
+      - { file: passersby-27.jpg, w: 480, h: 720, alt: "Musician playing a viol in low light" }
+  - id: spaces
+    title: Spaces
+    photos:
+      - { file: spaces-01.jpg, w: 720, h: 480, alt: "Two violins pinned with stones casting long shadows" }
+      - { file: spaces-02.jpg, w: 480, h: 720, alt: "Hillside greenery framed through a round window" }
+      - { file: spaces-03.jpg, w: 480, h: 720, alt: "Window light falling across a curved interior wall" }
+      - { file: spaces-04.jpg, w: 480, h: 720, alt: "Long vaulted cellblock corridor in an abandoned prison" }
+      - { file: spaces-05.jpg, w: 720, h: 480, alt: "Minneapolis skyline reflected in the Mississippi River" }
+      - { file: spaces-06.jpg, w: 480, h: 720, alt: "Tokyo Tower's red lattice soaring into an overcast sky" }
+      - { file: spaces-07.jpg, w: 480, h: 720, alt: "Chinese pagoda among golden willows reflected in lake" }
+      - { file: spaces-08.jpg, w: 480, h: 720, alt: "Black and white abstract of Ferris wheel spokes" }
+      - { file: spaces-09.jpg, w: 480, h: 720, alt: "Concrete bridge arch mirrored in a still river" }
+      - { file: spaces-10.jpg, w: 720, h: 480, alt: "Steel fire tower seen from below against blue sky" }
+      - { file: spaces-11.jpg, w: 720, h: 480, alt: "Black-and-white construction crane over brick rooftops" }
+      - { file: spaces-12.jpg, w: 480, h: 720, alt: "Kaleidoscopic purple glass ceiling installation" }
+      - { file: spaces-13.jpg, w: 480, h: 720, alt: "Green glass lamp before a curtained window" }
+      - { file: spaces-14.jpg, w: 480, h: 720, alt: "Spiral iron staircase curving up to a skylight" }
+      - { file: spaces-15.jpg, w: 480, h: 720, alt: "Wire sculptures casting shadows on sunlit wooden wall" }
+      - { file: spaces-16.jpg, w: 720, h: 480, alt: "Crumbling prison cell with an open wooden door" }
+      - { file: spaces-17.jpg, w: 480, h: 720, alt: "Abstract wooden sculpture glowing in warm light" }
+  - id: hours
+    title: Hours
+    photos:
+      - { file: hours-01.jpg, w: 720, h: 310, alt: "Vivid orange sunset over a river and bridge" }
+      - { file: hours-02.jpg, w: 720, h: 480, alt: "Alpenglow lighting jagged snow mountain peaks" }
+      - { file: hours-03.jpg, w: 480, h: 720, alt: "The sun sinking into the sea, a lone bird in flight" }
+      - { file: hours-04.jpg, w: 720, h: 405, alt: "City skyline at dusk behind a glowing traffic light" }
+      - { file: hours-05.jpg, w: 720, h: 480, alt: "Snow-capped peak catching first light above a still lake" }
+      - { file: hours-06.jpg, w: 720, h: 480, alt: "Balloon basket silhouette and tree against pink dawn sky" }
+      - { file: hours-07.jpg, w: 720, h: 405, alt: "Soft cumulus clouds drifting in a pale blue sky" }
+      - { file: hours-08.jpg, w: 720, h: 359, alt: "Layered clouds and hazy light over distant mountain ridges" }
+      - { file: hours-09.jpg, w: 480, h: 720, alt: "Seagull gliding beneath dramatic storm clouds" }
+      - { file: hours-10.jpg, w: 720, h: 480, alt: "Sky and clouds beyond a tall factory window grid" }
+      - { file: hours-11.jpg, w: 480, h: 720, alt: "Towering cumulus lit pink at sunset" }
+      - { file: hours-12.jpg, w: 720, h: 405, alt: "Light rays and haze over layered mountains" }
+      - { file: hours-13.jpg, w: 720, h: 405, alt: "Snowy peaks wrapped in heavy cloud" }
+      - { file: hours-14.jpg, w: 480, h: 720, alt: "Ferris wheel and a crescent moon against deep blue dusk" }
+      - { file: hours-15.jpg, w: 720, h: 405, alt: "Fiery sunset clouds over a calm river" }
+      - { file: hours-16.jpg, w: 720, h: 480, alt: "Vivid sunset clouds above a dark rooftop silhouette" }
+      - { file: hours-17.jpg, w: 480, h: 720, alt: "Leafy silhouette against a pink and grey dusk" }
+      - { file: hours-18.jpg, w: 480, h: 720, alt: "Lit pagoda tower rising above willows at dusk" }
+      - { file: hours-19.jpg, w: 720, h: 480, alt: "Curving beach reflecting a pink and orange dusk" }
+      - { file: hours-20.jpg, w: 480, h: 720, alt: "Pagoda eaves glowing against deep blue dusk sky" }
+      - { file: hours-21.jpg, w: 720, h: 405, alt: "Fiery pink sunset clouds over dark hills" }
+      - { file: hours-22.jpg, w: 720, h: 405, alt: "Pink twilight over silhouetted trees and buildings" }
+      - { file: hours-23.jpg, w: 720, h: 480, alt: "Sun setting behind silhouetted trees over still water" }
+      - { file: hours-24.jpg, w: 720, h: 480, alt: "Milky Way core arching above dark ridgeline" }
+      - { file: hours-25.jpg, w: 480, h: 720, alt: "Illuminated arched bridge glimpsed through pine branches at night" }
+      - { file: hours-26.jpg, w: 480, h: 720, alt: "Angel light sculpture glowing beside a dark stone church" }
+      - { file: hours-27.jpg, w: 480, h: 720, alt: "Rockefeller Center Christmas tree glowing between dark towers" }
+      - { file: hours-28.jpg, w: 480, h: 720, alt: "Ornate pagoda facade glowing with warm lights at night" }
+      - { file: hours-29.jpg, w: 480, h: 720, alt: "Towering bonfire blazing against a black night sky" }
+      - { file: hours-30.jpg, w: 480, h: 720, alt: "Geodesic dome glowing blue in the night" }
+      - { file: hours-31.jpg, w: 480, h: 720, alt: "Bright moon glowing in a black sky" }
